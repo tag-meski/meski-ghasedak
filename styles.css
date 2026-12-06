@@ -115,7 +115,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex="0"]:foc
   content: ''; position: absolute; inset: -35%;
   background: radial-gradient(40% 40% at 22% 18%, var(--bg-glow-1), transparent 60%),
               radial-gradient(46% 46% at 82% 88%, var(--bg-glow-2), transparent 62%);
-  animation: bg-pulse 14s ease-in-out infinite alternate;
+  /* Keep the soft color wash still; only individual decorative glyphs move. */
+  animation: none;
 }
 @keyframes bg-pulse { 0% { transform: translate(0,0) scale(1); } 100% { transform: translate(3%, -3%) scale(1.08); } }
 
