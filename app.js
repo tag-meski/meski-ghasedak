@@ -255,20 +255,16 @@
 
   /* ---------- Animated backgrounds ---------- */
   const BG_ITEMS = {
+    // Each letter is an independent floating element, not a single moving word.
     bgMeski: [
-      { type: 'text', value: 'MESKI', size: 96 },
+      ...Array.from('MESKI', value => ({ type: 'text', value, size: 72 })),
       { type: 'text', value: '𓀛', size: 54 },
       { type: 'text', value: '✵', size: 42 }
     ],
     bgGha: [
-      { type: 'text', value: 'GHASEDAK', size: 84 },
+      ...Array.from('GHASEDAK', value => ({ type: 'text', value, size: 68 })),
       { type: 'svg', sym: 'i-bubble', size: 48 },
       { type: 'svg', sym: 'i-dandelion', size: 56 }
-    ],
-    bgChannel: [
-      { type: 'text', value: 'MESKI', size: 66 },
-      { type: 'text', value: 'GHASEDAK', size: 66 },
-      { type: 'svg', sym: 'i-sparkle', size: 40 }
     ]
   };
 
@@ -313,7 +309,6 @@
   const initial = readHash();
   try { window.history.replaceState({ view: initial, from: null }, '', window.location.href); } catch (_) { /* ignore */ }
   setView(initial, { scroll: false });
-  fillBackground('bgMeski', BG_ITEMS.bgMeski, 14);
-  fillBackground('bgGha', BG_ITEMS.bgGha, 16);
-  fillBackground('bgChannel', BG_ITEMS.bgChannel, 12);
+  fillBackground('bgMeski', BG_ITEMS.bgMeski, 21);
+  fillBackground('bgGha', BG_ITEMS.bgGha, 20);
 })();

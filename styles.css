@@ -359,3 +359,22 @@ body:has(.page-channel:not([hidden])) .nav-item.is-active { color: #7556ad; }
  70% { opacity: var(--op); }
  100% { transform: translateY(-118vh) rotate(var(--rot)) scale(1.08); opacity: 0; }
 }
+
+/* The channel has a calm, static backdrop; the portrait's neon ring remains animated. */
+.page-channel { background: #fcfbfd; }
+.creators {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 360px);
+  gap: 12px;
+  margin: 0 auto 26px;
+}
+.creator {
+  gap: 3px;
+  padding: 14px 10px;
+  border: 1px solid #e6e1ec;
+  border-radius: 16px;
+  background: #fff;
+}
+.creator-name { font-weight: 600; letter-spacing: 0; }
+.creator-role { color: #8a8392; font-weight: 400; }
