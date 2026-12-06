@@ -382,18 +382,18 @@ body:has(.page-channel:not([hidden])) .nav-item.is-active { color: #7556ad; }
 .creator-role { color: #8a8392; font-weight: 400; }
 
 /* Channel-only dark, static surface and individual channel cards. */
-.page-channel { background: #211f2d; }
+.page-channel { background: #1b1a2a; }
 .page-channel .channel-card h1 { color: #f8f5fb; }
 .page-channel .creator { background: #302c3c; border-color: #484156; }
 .page-channel .creator-name { color: #f6f2fb; }
 .page-channel .creator-role { color: #c1b6cc; }
 .page-channel .profile-frame { border-color: #f7f3fb; }
 .page-channel .profile-ring::before {
-  filter: drop-shadow(0 0 9px rgba(240, 151, 243, .65)) drop-shadow(0 0 20px rgba(154, 126, 255, .40));
+  filter: drop-shadow(0 0 10px rgba(240, 151, 243, .72)) drop-shadow(0 0 23px rgba(154, 126, 255, .46));
 }
 @keyframes ring-hue {
-  0% { filter: hue-rotate(0deg) drop-shadow(0 0 9px rgba(240, 151, 243, .65)) drop-shadow(0 0 20px rgba(154, 126, 255, .40)); }
-  100% { filter: hue-rotate(360deg) drop-shadow(0 0 9px rgba(240, 151, 243, .65)) drop-shadow(0 0 20px rgba(154, 126, 255, .40)); }
+  0% { filter: hue-rotate(0deg) drop-shadow(0 0 10px rgba(240, 151, 243, .72)) drop-shadow(0 0 23px rgba(154, 126, 255, .46)); }
+  100% { filter: hue-rotate(360deg) drop-shadow(0 0 10px rgba(240, 151, 243, .72)) drop-shadow(0 0 23px rgba(154, 126, 255, .46)); }
 }
 .channels-list { display: grid; gap: 12px; width: min(100%, 360px); margin: 0 auto; text-align: right; }
 .channel-entry { padding: 15px 16px; border: 1px solid #494252; border-radius: 17px; background: #302c3c; }
