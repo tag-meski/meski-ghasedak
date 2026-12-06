@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fde7f0">
+  <meta name="description" content="با MESKI و GHASEDAK تگ‌های تزئینی فارسی بساز و کپی کن.">
+  <title>MESKI | GHASEDAK</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-meski" viewBox="0 0 24 24"><path d="M12 2l1.6 6.4L20 10l-6.4 1.6L12 18l-1.6-6.4L4 10l6.4-1.6L12 2Z"/></symbol>
+    <symbol id="i-ghasedak" viewBox="0 0 24 24"><circle cx="10" cy="14" r="6"/><circle cx="17.5" cy="7" r="2.6"/></symbol>
+    <symbol id="i-channel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4"/><path d="M8 8a6.5 6.5 0 0 0 0 8M16 8a6.5 6.5 0 0 1 0 8M4.8 4.8a11 11 0 0 0 0 14.4M19.2 4.8a11 11 0 0 1 0 14.4"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14 21 3"/><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-loader" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.6 6.4L20 10l-6.4 1.6L12 18l-1.6-6.4L4 10l6.4-1.6L12 3Z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></symbol>
+    <symbol id="i-bubble" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></symbol>
+    <symbol id="i-dandelion" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.8"/><path d="M12 12V3M12 12l7.5-4.5M12 12l7.5 4.5M12 12V21M12 12L4.5 16.5M12 12 4.5 7.5"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="MESKI | GHASEDAK">
+        <span class="brand-meski">MESKI</span>
+        <span class="brand-sep">|</span>
+        <span class="brand-gha">GHASEDAK</span>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <!-- ============ MESKI ============ -->
+      <section class="page page-meski" id="page-meski" data-page="meski" aria-labelledby="meski-title">
+        <div class="page-bg" id="bgMeski" aria-hidden="true"></div>
+        <div class="page-content">
+          <div class="hero">
+            <span class="hero-badge hero-badge--meski" aria-hidden="true"><svg class="icon"><use href="#i-meski"></use></svg></span>
+            <h1 id="meski-title">ساخت تگ مسکی</h1>
+            <p>نام مخاطب را به فارسی وارد کن و تگ اختصاصی‌اش را بساز.</p>
+          </div>
+
+          <section class="builder-card" aria-labelledby="meski-title">
+            <form id="meskiForm" class="builder-form" novalidate>
+              <label class="field-label" for="meskiName">نام مخاطب (فارسی)</label>
+              <div class="input-wrap" id="meskiWrap">
+                <svg class="icon input-icon" aria-hidden="true"><use href="#i-user"></use></svg>
+                <input id="meskiName" name="meskiName" type="text" dir="rtl" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="مثل امیر" aria-describedby="meskiHint meskiError" aria-invalid="false">
+                <span class="char-count" id="meskiCount">۰ / ۳۰</span>
+              </div>
+              <p class="field-hint" id="meskiHint">فقط حروف فارسی و فاصله؛ از ۱ تا ۳۰ کاراکتر.</p>
+              <p class="field-error" id="meskiError" role="alert" hidden></p>
+              <button class="button button-primary" id="meskiButton" type="submit">
+                <svg class="icon button-icon" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+                <span class="button-label">ساخت تگ مسکی</span>
+                <svg class="icon button-spinner" aria-hidden="true"><use href="#i-loader"></use></svg>
+              </button>
+            </form>
+          </section>
+
+          <section class="result-section" aria-label="نتیجه تگ مسکی">
+            <div class="result-card" id="meskiResult" hidden>
+              <div class="result-card-top">
+                <span class="result-label"><span class="ready-dot"></span> تگ مسکی آماده شد</span>
+              </div>
+              <div class="result-output-row">
+                <p class="result-tag" id="meskiTag" dir="ltr" tabindex="0" aria-label="متن کامل تگ مسکی"></p>
+                <button class="button button-copy" id="meskiCopy" type="button" aria-label="کپی تگ مسکی" title="کپی تگ">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+                  <span>کپی تگ</span>
+                </button>
+              </div>
+              <p class="result-footnote"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg> متن را می‌توانی انتخاب کنی یا دکمه کپی را بزنی.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ GHASEDAK ============ -->
+      <section class="page page-ghasedak" id="page-ghasedak" data-page="ghasedak" aria-labelledby="gha-title" hidden>
+        <div class="page-bg" id="bgGha" aria-hidden="true"></div>
+        <div class="page-content">
+          <div class="hero">
+            <span class="hero-badge hero-badge--gha" aria-hidden="true"><svg class="icon"><use href="#i-ghasedak"></use></svg></span>
+            <h1 id="gha-title">ساخت تگ قاصدک</h1>
+            <p>نام مخاطب را به فارسی وارد کن و تگ اختصاصی‌اش را بساز.</p>
+          </div>
+
+          <section class="builder-card" aria-labelledby="gha-title">
+            <form id="ghaForm" class="builder-form" novalidate>
+              <label class="field-label" for="ghaName">نام مخاطب (فارسی)</label>
+              <div class="input-wrap" id="ghaWrap">
+                <svg class="icon input-icon" aria-hidden="true"><use href="#i-user"></use></svg>
+                <input id="ghaName" name="ghaName" type="text" dir="rtl" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="مثل امیر" aria-describedby="ghaHint ghaError" aria-invalid="false">
+                <span class="char-count" id="ghaCount">۰ / ۳۰</span>
+              </div>
+              <p class="field-hint" id="ghaHint">فقط حروف فارسی و فاصله؛ از ۱ تا ۳۰ کاراکتر.</p>
+              <p class="field-error" id="ghaError" role="alert" hidden></p>
+              <button class="button button-primary" id="ghaButton" type="submit">
+                <svg class="icon button-icon" aria-hidden="true"><use href="#i-ghasedak"></use></svg>
+                <span class="button-label">ساخت تگ قاصدک</span>
+                <svg class="icon button-spinner" aria-hidden="true"><use href="#i-loader"></use></svg>
+              </button>
+            </form>
+          </section>
+
+          <section class="result-section" aria-label="نتیجه تگ قاصدک">
+            <div class="result-card" id="ghaResult" hidden>
+              <div class="result-card-top">
+                <span class="result-label"><span class="ready-dot"></span> تگ قاصدک آماده شد</span>
+              </div>
+              <div class="result-output-row">
+                <p class="result-tag" id="ghaTag" dir="ltr" tabindex="0" aria-label="متن کامل تگ قاصدک"></p>
+                <button class="button button-copy" id="ghaCopy" type="button" aria-label="کپی تگ قاصدک" title="کپی تگ">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+                  <span>کپی تگ</span>
+                </button>
+              </div>
+              <p class="result-footnote"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg> متن را می‌توانی انتخاب کنی یا دکمه کپی را بزنی.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ CHANNEL ============ -->
+      <section class="page page-channel" id="page-channel" data-page="channel" aria-labelledby="channel-title" hidden>
+        <div class="page-bg" id="bgChannel" aria-hidden="true"></div>
+        <div class="page-content">
+          <div class="channel-card">
+            <div class="profile-ring">
+              <div class="profile-frame">
+                <img class="profile-img" id="profileImg" src="https://cdn.imgurl.ir/uploads/c953818_.jpg" alt="تصویر پروفایل کانال" loading="lazy" decoding="async">
+                <div class="profile-fallback" id="profileFallback" hidden aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+                </div>
+              </div>
+            </div>
+
+            <h1 id="channel-title">کانال ما</h1>
+
+            <div class="creators">
+              <div class="creator">
+                <span class="creator-name">رامین</span>
+                <span class="creator-role">خالق مسکی</span>
+              </div>
+              <span class="creator-divider" aria-hidden="true"></span>
+              <div class="creator">
+                <span class="creator-name">مینا</span>
+                <span class="creator-role">ملکه خالق</span>
+              </div>
+            </div>
+
+            <a class="button button-channel" id="channelButton" href="https://rubika.ir/Voice_call_active" target="_blank" rel="noopener noreferrer">
+              <img class="channel-icon" src="rubika.svg" alt="" aria-hidden="true">
+              <span class="channel-text">
+                <strong>ورود به کانال روبیکا</strong>
+                <bdi class="channel-id" dir="ltr">@Voice_call_active</bdi>
+              </span>
+              <svg class="icon channel-external" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="ناوبری اصلی">
+      <a class="nav-item is-active" href="#meski" data-navigate="meski" aria-current="page"><span class="nav-icon"><svg class="icon" aria-hidden="true"><use href="#i-meski"></use></svg></span><span>تگ مسکی</span></a>
+      <a class="nav-item" href="#ghasedak" data-navigate="ghasedak"><span class="nav-icon"><svg class="icon" aria-hidden="true"><use href="#i-ghasedak"></use></svg></span><span>تگ قاصدک</span></a>
+      <a class="nav-item" href="#channel" data-navigate="channel"><span class="nav-icon"><svg class="icon" aria-hidden="true"><use href="#i-channel"></use></svg></span><span>کانال ما</span></a>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <span class="toast-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+    <span class="toast-message" id="toastMessage"></span>
+  </div>
+</body>
+</html>
