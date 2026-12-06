@@ -290,8 +290,11 @@
       }
       const x = Math.random() * 100;
       const size = spec.size || (40 + Math.random() * 60);
-      const dur = 12 + Math.random() * 16;
-      const delay = Math.random() * dur;
+      // Distinct speed, starting phase, and sideways route for every element.
+      const dur = 18 + i * 0.73;
+      const delay = (i * 3.17) % dur;
+      const sway = ((i % 2 ? -1 : 1) * (14 + (i * 11) % 32)) + 'px';
+      const driftX = ((i % 3 - 1) * (20 + (i * 7) % 38)) + 'px';
       const op = 0.14 + Math.random() * 0.10;
       const rot = (Math.random() * 40 - 20).toFixed(1) + 'deg';
       el.style.setProperty('--x', x.toFixed(2) + '%');
@@ -300,6 +303,8 @@
       el.style.setProperty('--delay', '-' + delay.toFixed(2) + 's');
       el.style.setProperty('--op', op.toFixed(3));
       el.style.setProperty('--rot', rot);
+      el.style.setProperty('--sway', sway);
+      el.style.setProperty('--drift-x', driftX);
       frag.appendChild(el);
     }
     container.appendChild(frag);

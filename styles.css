@@ -355,10 +355,11 @@ body:has(.page-channel:not([hidden])) .nav-item.is-active { color: #7556ad; }
   .bg-word:nth-child(3n + 2), .bg-sym:nth-child(3n + 2) { top: 42%; }
 }
 @keyframes drift {
-  0% { transform: translateY(18px) rotate(var(--rot)) scale(.94); opacity: 0; }
- 14% { opacity: var(--op); }
- 70% { opacity: var(--op); }
- 100% { transform: translateY(-118vh) rotate(var(--rot)) scale(1.08); opacity: 0; }
+  0% { transform: translate(0, 18px) rotate(var(--rot)) scale(.94); opacity: 0; }
+  14% { opacity: var(--op); }
+  50% { transform: translate(var(--sway, 0px), -59vh) rotate(var(--rot)) scale(1.03); }
+  70% { opacity: var(--op); }
+  100% { transform: translate(var(--drift-x, 0px), -118vh) rotate(var(--rot)) scale(1.08); opacity: 0; }
 }
 
 /* The channel has a calm, static backdrop; the portrait's neon ring remains animated. */
